@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liverpool FC | ด.ช.ชนกันต์ จันทร์เป็ง</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+  line-height: 1.7;
+}
+
+header {
+  background: #c8102e;
+  padding: 18px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+nav {
+  background: #171717;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  background: #c8102e;
+}
+
+.hero {
+  min-height: 420px;
+  background:
+  linear-gradient(#0009,#000b),
+  url("https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1600")
+  center/cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.hero h2 {
+  font-size: 48px;
+  color: #ff304f;
+}
+
+.hero p {
+  font-size: 19px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: #c8102e;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+section {
+  padding: 55px 8%;
+}
+
+section h2 {
+  color: #ff304f;
+  font-size: 30px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #c8102e;
+  padding-bottom: 10px;
+}
+
+.card {
+  background: #202020;
+  padding: 22px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border-left: 4px solid #c8102e;
+}
+
+.card h3 {
+  color: #ff526b;
+  margin-bottom: 10px;
+}
+
+.players {
+  display: grid;
+  grid-template-columns:
+  repeat(auto-fit,minmax(180px,1fr));
+  gap: 15px;
+}
+
+.player {
+  background: #202020;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  transition: .3s;
+}
+
+.player:hover {
+  transform: translateY(-5px);
+  background: #c8102e;
+}
+
+.number {
+  font-size: 35px;
+  color: #ff304f;
+  font-weight: bold;
+}
+
+.trophies {
+  display: grid;
+  grid-template-columns:
+  repeat(auto-fit,minmax(180px,1fr));
+  gap: 15px;
+}
+
+.trophy {
+  background: #292929;
+  padding: 25px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.trophy h3 {
+  color: gold;
+  font-size: 32px;
+}
+
+.more a {
+  display: inline-block;
+  color: #ff536c;
+  margin: 8px;
+}
+
+footer {
+  background: #c8102e;
+  padding: 30px;
+  text-align: center;
+}
+
+footer a {
+  color: white;
+}
+
+@media(max-width:600px) {
+  .hero h2 {
+    font-size: 34px;
+  }
+
+  section {
+    padding: 35px 5%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🔴 LIVERPOOL FC</h1>
+  <p>THE PRIDE OF ANFIELD</p>
+</header>
+
+<nav>
+  <a href="#home">หน้าแรก</a>
+  <a href="#history">ประวัติสโมสร</a>
+  <a href="#players">นักเตะ</a>
+  <a href="#trophies">ผลงาน</a>
+  <a href="#contact">ติดต่อผู้พัฒนา</a>
+</nav>
+
+<div class="hero" id="home">
+  <h2>YOU'LL NEVER WALK ALONE</h2>
+  <p>ยินดีต้อนรับสู่เว็บไซต์แฟนคลับลิเวอร์พูล</p>
+  <a href="#history" class="btn">EXPLORE LIVERPOOL</a>
+</div>
+
+<section id="history">
+  <h2>🏟️ ประวัติสโมสร</h2>
+
+  <div class="card">
+    <h3>จุดเริ่มต้นของ Liverpool FC</h3>
+    <p>
+      สโมสรฟุตบอลลิเวอร์พูลก่อตั้งขึ้นเมื่อวันที่
+      3 มิถุนายน ค.ศ. 1892 โดยจอห์น ฮูลดิง
+      (John Houlding) และมีสนามเหย้าคือแอนฟิลด์
+      (Anfield) ตั้งอยู่ในเมืองลิเวอร์พูล ประเทศอังกฤษ
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>เอกลักษณ์ของสโมสร</h3>
+    <p>
+      ลิเวอร์พูลมีฉายาว่า The Reds หรือหงส์แดง
+      มีสีประจำทีมคือสีแดง และมีคำขวัญประจำสโมสร
+      ที่มีชื่อเสียงคือ You'll Never Walk Alone
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>สนามเหย้า</h3>
+    <p>
+      สนามแอนฟิลด์เป็นสนามเหย้าของสโมสร
+      ซึ่งมีประวัติศาสตร์ยาวนานและเป็นสถานที่
+      ที่แฟนบอลทั่วโลกจดจำ
+    </p>
+  </div>
+</section>
+
+<section id="players">
+  <h2>⚽ รายชื่อนักเตะชุดใหญ่</h2>
+  <p>รายชื่อนักเตะตัวอย่าง ฤดูกาล 2026-2027</p>
+
+  <h3>ผู้รักษาประตู</h3>
+  <div class="players">
+    <div class="player">
+      <div class="number">1</div>
+      <h3>Alisson Becker</h3>
+      <p>ผู้รักษาประตู</p>
+    </div>
+    <div class="player">
+      <div class="number">25</div>
+      <h3>Giorgi Mamardashvili</h3>
+      <p>ผู้รักษาประตู</p>
+    </div>
+    <div class="player">
+      <div class="number">28</div>
+      <h3>Freddie Woodman</h3>
+      <p>ผู้รักษาประตู</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:25px">กองหลัง</h3>
+  <div class="players">
+    <div class="player">
+      <div class="number">4</div>
+      <h3>Virgil van Dijk</h3>
+      <p>กองหลัง / กัปตันทีม</p>
+    </div>
+    <div class="player">
+      <div class="number">2</div>
+      <h3>Joe Gomez</h3>
+      <p>กองหลัง</p>
+    </div>
+    <div class="player">
+      <div class="number">6</div>
+      <h3>Milos Kerkez</h3>
+      <p>กองหลัง</p>
+    </div>
+    <div class="player">
+      <div class="number">12</div>
+      <h3>Conor Bradley</h3>
+      <p>กองหลัง</p>
+    </div>
+    <div class="player">
+      <div class="number">30</div>
+      <h3>Jeremie Frimpong</h3>
+      <p>กองหลัง</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:25px">กองกลาง</h3>
+  <div class="players">
+    <div class="player">
+      <div class="number">8</div>
+      <h3>Dominik Szoboszlai</h3>
+      <p>กองกลาง</p>
+    </div>
+    <div class="player">
+      <div class="number">10</div>
+      <h3>Alexis Mac Allister</h3>
+      <p>กองกลาง</p>
+    </div>
+    <div class="player">
+      <div class="number">38</div>
+      <h3>Ryan Gravenberch</h3>
+      <p>กองกลาง</p>
+    </div>
+    <div class="player">
+      <div class="number">7</div>
+      <h3>Florian Wirtz</h3>
+      <p>กองกลาง</p>
+    </div>
+    <div class="player">
+      <div class="number">3</div>
+      <h3>Wataru Endo</h3>
+      <p>กองกลาง</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:25px">กองหน้า</h3>
+  <div class="players">
+    <div class="player">
+      <div class="number">9</div>
+      <h3>Alexander Isak</h3>
+      <p>กองหน้า</p>
+    </div>
+    <div class="player">
+      <div class="number">18</div>
+      <h3>Cody Gakpo</h3>
+      <p>กองหน้า</p>
+    </div>
+    <div class="player">
+      <div class="number">22</div>
+      <h3>Hugo Ekitike</h3>
+      <p>กองหน้า</p>
+    </div>
+    <div class="player">
+      <div class="number">14</div>
+      <h3>Federico Chiesa</h3>
+      <p>กองหน้า</p>
+    </div>
+  </div>
+
+  <p>
+    <a href="https://www.liverpoolfc.com/teams/mens-team"
+       target="_blank" class="btn">
+       ดูรายชื่อนักเตะทั้งหมด
+    </a>
+  </p>
+</section>
+
+<section id="trophies">
+  <h2>🏆 ผลงานและความสำเร็จ</h2>
+
+  <div class="trophies">
+    <div class="trophy">
+      <h3>20</h3>
+      <p>แชมป์ลีกสูงสุดอังกฤษ</p>
+    </div>
+
+    <div class="trophy">
+      <h3>6</h3>
+      <p>แชมป์ยุโรป European Cup</p>
+    </div>
+
+    <div class="trophy">
+      <h3>8</h3>
+      <p>แชมป์ FA Cup</p>
+    </div>
+
+    <div class="trophy">
+      <h3>10</h3>
+      <p>แชมป์ League Cup</p>
+    </div>
+
+    <div class="trophy">
+      <h3>1</h3>
+      <p>แชมป์ FIFA Club World Cup</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:25px">
+    <h3>เหตุการณ์สำคัญ</h3>
+    <p>1892 - ก่อตั้งสโมสรลิเวอร์พูล</p>
+    <p>1977 - คว้าแชมป์ยุโรปครั้งแรก</p>
+    <p>2005 - คว้าแชมป์ยุโรปที่อิสตันบูล</p>
+    <p>2019 - คว้าแชมป์ UEFA Champions League</p>
+    <p>2020 - คว้าแชมป์พรีเมียร์ลีก</p>
+    <p>2025 - คว้าแชมป์ลีกสูงสุดอังกฤษสมัยที่ 20</p>
+  </div>
+</section>
+
+<section class="more">
+  <h2>🔗 เว็บไซต์เพิ่มเติม</h2>
+
+  <a href="https://www.liverpoolfc.com/"
+     target="_blank">เว็บไซต์ทางการลิเวอร์พูล</a>
+
+  <a href="https://www.premierleague.com/"
+     target="_blank">Premier League</a>
+
+  <a href="https://www.uefa.com/"
+     target="_blank">UEFA</a>
+</section>
+
+<section id="contact">
+  <h2>📞 ติดต่อผู้พัฒนาเว็บไซต์</h2>
+
+  <div class="card">
+    <h3>ผู้พัฒนาเว็บไซต์</h3>
+    <p>ชื่อ: ด.ช.ชนกันต์ จันทร์เป็ง</p>
+    <p>Line ID: 0848046396</p>
+    <p>หน้าที่: ออกแบบและพัฒนาเว็บไซต์</p>
+    <p>ภาษา: HTML / CSS / JavaScript</p>
+  </div>
+</section>
+
+<footer>
+  <h2>LIVERPOOL FC</h2>
+  <p>YOU'LL NEVER WALK ALONE</p>
+  <p>จัดทำโดย ด.ช.ชนกันต์ จันทร์เป็ง</p>
+  <p>เว็บไซต์แฟนคลับเพื่อการศึกษา</p>
+  <p>© 2026 Liverpool Fan Website</p>
+</footer>
+
+</body>
+</html>
